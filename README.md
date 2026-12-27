@@ -2,6 +2,10 @@
 
 给 DSH 用的小插件：插件市场更新容易出错，那就让插件自己检查、自己更新、自己记下谁暂时更不了。
 
+## 安装
+
+npm 包名是 `@amane779/dsh-plugin-auto-updater`，可以让 DSH 从 npm 安装，或者在插件管理里填这个包名。
+
 ## 它什么时候自检
 
 - DSH 启动后约 15 秒；
@@ -47,7 +51,7 @@
 
 ```yaml
 - id: plugin-auto-updater
-  name: '@local/dsh-plugin-auto-updater'
+  name: '@amane779/dsh-plugin-auto-updater'
   config:
     includePrerelease: false   # true = 稳定版也自动升预发布版
     startupDelayMs: 15000      # 启动后延迟多久首次自检

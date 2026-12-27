@@ -1,9 +1,20 @@
 {
-  "name": "@local/dsh-plugin-auto-updater",
+  "name": "@amane779/dsh-plugin-auto-updater",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "插件自检与自动更新：每次插件管理操作、定时和启动后检查可更新的第三方插件，能更的直接更；暂时不兼容或更新失败的写入持久追踪标记，等可以更新时自动更新。",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/newmegame/plugin-auto-updater.git"
+  },
+  "homepage": "https://github.com/newmegame/plugin-auto-updater#readme",
+  "bugs": {
+    "url": "https://github.com/newmegame/plugin-auto-updater/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
