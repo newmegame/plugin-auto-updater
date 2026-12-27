@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin Auto-Updater",
+    "description": "Self-checks after plugin changes, at startup, and on a schedule: updates every third-party plugin with a compatible newer version, tracks temporarily blocked or failed plugins, and updates them automatically once they become installable."
+  }
+}

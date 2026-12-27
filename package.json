@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-plugin-auto-updater",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "插件自检与自动更新：每次插件管理操作、定时和启动后检查可更新的第三方插件，能更的直接更；暂时不兼容或更新失败的写入持久追踪标记，等可以更新时自动更新。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/updater.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

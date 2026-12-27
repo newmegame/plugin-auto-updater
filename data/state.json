@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-27T14:40:37.462Z",
+  "tracked": {
+    "@furongjun1999/dsh-memory": {
+      "name": "@furongjun1999/dsh-memory",
+      "event": "tracked",
+      "installedVersion": "0.12.1",
+      "targetVersion": "1.0.9",
+      "reasonCode": "incompatible",
+      "reason": "1.0.9 与当前环境不兼容（当前 DSH 0.4.0-rc.1，插件 1.0.9）",
+      "firstTrackedAt": "2026-12-27T14:37:45.507Z",
+      "lastCheckedAt": "2026-12-27T14:39:27.652Z",
+      "attempts": 2
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-27T14:37:45.507Z",
+      "name": "@furongjun1999/dsh-memory",
+      "event": "tracked",
+      "installedVersion": "0.12.1",
+      "targetVersion": "1.0.9",
+      "reasonCode": "incompatible",
+      "reason": "1.0.9 与当前环境不兼容（当前 DSH 0.4.0-rc.1，插件 1.0.9）"
+    },
+    {
+      "at": "2026-12-27T14:37:45.507Z",
+      "name": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
+      "event": "updated",
+      "from": "0.3.0-rc.1",
+      "to": "0.4.0-rc.1"
+    }
+  ],
+  "lastRun": {
+    "trigger": "manual",
+    "startedAt": "2026-12-27T14:39:27.652Z",
+    "finishedAt": "2026-12-27T14:40:37.462Z",
+    "scanned": 51,
+    "eligible": 16,
+    "updated": [],
+    "tracked": [
+      {
+        "name": "@furongjun1999/dsh-memory",
+        "installedVersion": "0.12.1",
+        "targetVersion": "1.0.9",
+        "reasonCode": "incompatible",
+        "reason": "1.0.9 与当前环境不兼容（当前 DSH 0.4.0-rc.1，插件 1.0.9）",
+        "firstTrackedAt": "2026-12-27T14:37:45.507Z",
+        "attempts": 2
+      }
+    ],
+    "upToDate": [
+      {
+        "name": "billion-context",
+        "version": "0.1.219"
+      },
+      {
+        "name": "@anysearch/anysearch-dsh",
+        "version": "0.2.0"
+      },
+      {
+        "name": "dsh-agnes-multimodal",
+        "version": "1.1.0"
+      },
+      {
+        "name": "dsh-whale-widget",
+        "version": "0.4.3"
+      },
+      {
+        "name": "dsh-persona-dafeiyu",
+        "version": "0.9.0"
+      },
+      {
+        "name": "dsh-vision-router",
+        "version": "3.8.1"
+      },
+      {
+        "name": "dsh-meme",
+        "version": "0.2.1"
+      },
+      {
+        "name": "@memef1f1y/dsh-plugin-tts",
+        "version": "0.13.2"
+      },
+      {
+        "name": "dsh-voice",
+        "version": "0.12.1"
+      },
+      {
+        "name": "dsh-remotion",
+        "version": "0.14.1"
+      },
+      {
+        "name": "@linxin666/dsh-client-ui-skill-explorer",
+        "version": "0.4.41"
+      },
+      {
+        "name": "@xmanrui/dsh-im",
+        "version": "5.16.1"
+      },
+      {
+        "name": "dsh-better-sidebar",
+        "version": "0.36.0"
+      },
+      {
+        "name": "dsh-game-material-master",
+        "version": "0.14.0"
+      },
+      {
+        "name": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
+        "version": "0.4.0-rc.1"
+      }
+    ],
+    "skipped": [
+      {
+        "name": "@deepseek-ai/dsh-base",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-web-app",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-desktop-host",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@local/blender-bridge",
+        "version": "1.0.0",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@local/dsh-bili-live",
+        "version": "1.0.0",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@local/dsh-sidebar-panel-fold",
+        "version": "1.1.0",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@local/dsh-session-categories",
+        "version": "1.1.6",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@local/dsh-qq",
+        "version": "1.1.0",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-subagent-claude-code",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@local/dsh-plugin-auto-updater",
+        "version": "0.1.0",
+        "reason": "not-updatable-from-registry"
+      },
+      {
+        "name": "@deepseek-ai/dsh-acp-app",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-headless",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-sdk-app",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-sdk-minimal",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-sdk-preset",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-read-aloud-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-auto-review",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-liveshare",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-session-search",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-cua-mcp",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-timeline",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-experimental-forge-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-client-ui-connectors",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-office-frame-forwarding-bundle",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-session-auto-resume",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-client-ui-exec-host",
+        "version": "0.4.0-rc.1",
+        "reason": "not-a-replaceable-third-party-package"
+      },
+      {
+        "name": "@deepseek-ai/dsh-subagent-codex",
+        "version": null,
+        "reason": "not-a-replaceable-third-party-package"
+      }
+    ],
+    "errors": []
+  }
+}
